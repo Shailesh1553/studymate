@@ -1,4 +1,4 @@
-# config/settings.py
+# Configuration settings for StudyMate
 
 # Embedding Model
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
